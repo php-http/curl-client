@@ -30,7 +30,7 @@ jobs:
     steps:
       # Checks out a copy of your repository on the ubuntu machine
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup PHP Action
         uses: shivammathur/setup-php@v2
